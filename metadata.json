@@ -1,0 +1,6 @@
+{
+  "name": "Ngọc Thảo Printing — Photocopy & In Ấn A4–A0 Gò Vấp",
+  "description": "Ngọc Thảo Printing tại 144 Lê Đức Thọ, P. AN NHƠN, TP.HCM: Photocopy, in màu/đen, scan khổ giấy A4–A0, in hóa đơn 1 liên & nhiều liên, làm bìa mạ vàng lấy ngay, nạp mực & sửa chữa máy in.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
